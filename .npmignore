@@ -1,0 +1,69 @@
+# 源代码
+src/
+*.ts
+*.tsx
+!*.d.ts
+
+# 开发文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 配置文件
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
+.eslintrc*
+.prettierrc*
+
+# 开发依赖
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 测试
+tests/
+test/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+coverage/
+.nyc_output/
+
+# 开发工具
+.env
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 构建工具
+dist-ssr/
+*.local
+
+# 文档（保留 README.md）
+docs/
+*.md
+!README.md
+
+# 示例
+examples/
+demo/
+index.html
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# 其他
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp

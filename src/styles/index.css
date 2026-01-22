@@ -1,0 +1,33 @@
+/**
+ * HAP 视图插件样式
+ */
+
+.hap-dashboard {
+  min-height: 100vh;
+  background: #f0f2f5;
+}
+
+.hap-dashboard .ant-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.hap-dashboard .ant-statistic-title {
+  font-size: 14px;
+  color: #8c8c8c;
+}
+
+.hap-dashboard .ant-table {
+  background: #fff;
+}
+
+.hap-dashboard .ant-tabs-content-holder {
+  padding-top: 16px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .hap-dashboard .ant-card {
+    margin-bottom: 16px;
+  }
+}

@@ -1,0 +1,132 @@
+/**
+ * 床位选择组件样式
+ */
+
+.bed-selection-container {
+  width: 100%;
+}
+
+.bed-layouts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bed-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.bed-item {
+  position: relative;
+  aspect-ratio: 1;
+  min-height: 80px;
+  border: 2px solid #d9d9d9;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  color: #fff;
+  font-weight: 500;
+  user-select: none;
+}
+
+.bed-item:hover:not(.disabled) {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-color: #1890ff;
+  z-index: 10;
+}
+
+.bed-item.selected {
+  border-color: #1890ff;
+  border-width: 3px;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.bed-item.disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.bed-item.disabled:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.bed-item.bed-type-upper {
+  border-top: 2px dashed rgba(255, 255, 255, 0.5);
+}
+
+.bed-item.bed-type-lower {
+  border-bottom: 2px dashed rgba(255, 255, 255, 0.5);
+}
+
+.bed-number {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.bed-type {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.bed-check-icon {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  font-size: 16px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  padding: 2px;
+}
+
+.bed-close-icon {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  font-size: 16px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  padding: 2px;
+}
+
+.bed-legend {
+  font-size: 14px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .bed-item {
+    min-height: 60px;
+  }
+
+  .bed-number {
+    font-size: 14px;
+  }
+
+  .bed-type {
+    font-size: 10px;
+  }
+}
+
+/* 动画效果 */
+@keyframes bedPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.bed-item.selected {
+  animation: bedPulse 2s ease-in-out infinite;
+}
