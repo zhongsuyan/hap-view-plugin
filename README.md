@@ -221,6 +221,37 @@ function App() {
 
 MIT
 
+### **3. 附件（可选）**
+可以上传：
+- 编译后的dist目录zip包
+- 示例代码
+- 文档
+
+### **4. 发布选项**
+- [ ] **Set as a pre-release** ← **不要勾选**（这是正式版）
+- 其他保持默认
+
+## **现在发布**
+
+**点击绿色按钮**：
+[Publish release]
+
+## **发布后验证**
+
+### **1. 查看Release页面**
+发布后访问：
+https://github.com/zhongsuyan/hap-view-plugin/releases
+
+应该看到：
+- Release v1.0.0
+- 完整的描述信息
+- 下载链接
+
+### **2. 添加徽章到README**
+在README.md中添加：
+```markdown
+[![GitHub release](https://img.shields.io/github/v/release/zhongsuyan/hap-view-plugin)](https://github.com/zhongsuyan/hap-view-plugin/releases)
+
 ## 相关资源
 
 - [HAP 文档](https://www.mingdao.com/)
